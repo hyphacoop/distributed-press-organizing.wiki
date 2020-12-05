@@ -1,7 +1,8 @@
 # What is COMPOST?
 
 [COMPOST](https://compost.digital) is a magazine about the digital commons. But we also see it as a process to metabolize and renew our relationships with the Web, to imagine and build interdependent, equitable, and solidarity-based systems of communication and knowledge sharing.
-Our goals
+
+## Our goals
 
 We wish to:
 
