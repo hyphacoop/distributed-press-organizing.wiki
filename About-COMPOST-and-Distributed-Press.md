@@ -11,7 +11,7 @@ We wish to:
 
 While current publishing platforms harness the power of networks to trap and atomize authors on their platforms, we seek collective success by giving creators control over their method and tools of publication while sharing in the financial success of our endeavour. 
 
-Our eventual goal is to develop an author-owned publishing co-operative, however, we expect that we will only incorporate a co-operative entity by 2022. Before that, will experiment with and establish sustainable revenue models and governance processes. While being a non-legal entity, COMPOST magazine is hosted by [Hypha Worker Co-operative](https://www.hypha.coop).
+Our eventual goal is to develop an author-owned publishing co-operative. However, we expect to only incorporate our co-operative entity by 2022. Before that, we will experiment with and establish our revenue models and governance processes. While being a non-legal entity, COMPOST magazine is hosted by [Hypha Worker Co-operative](https://www.hypha.coop).
 
 # What is Distributed Press?
 
