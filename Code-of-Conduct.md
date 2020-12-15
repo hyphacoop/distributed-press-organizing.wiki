@@ -15,7 +15,8 @@ We do not tolerate harassment of organization members and participants in any fo
 * inappropriate physical contact
 * unwelcome sexual attention
 * advocating for, or encouraging, any of the above behaviour
-* sexual language and imagery is not appropriate for any organization interactions, including in online spaces.
+
+Sexual language and imagery is not appropriate for any project interactions, including in online spaces.
 
 Participants asked to stop any harassing behaviour are expected to comply immediately. Participants violating these rules may be sanctioned or asked to leave, at the discretion of the organizers.
 
