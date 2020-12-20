@@ -28,15 +28,17 @@ Web Monetization is a proposed web standard that allows websites to request a st
 
 It enables new revenue models for websites and web-based services and is an alternative to subscription services and advertising, all while preserving the user's privacy.
 
+The concepts of **senders** and **receivers** are important in the Web Monetization standard. These are explained below.
+
 **Senders**
 
-A Web Monetization sender is a digital entity that makes payments on behalf of a user (e.g., COMPOST’s readers) and is capable of sending micropayments to Web Monetization receivers.
+A Web Monetization _sender_ is a digital entity that makes payments on behalf of a user (e.g., COMPOST’s readers) and is capable of sending micropayments to Web Monetization receivers.
 
-COMPOST will support multiple senders through Web Monetization. Examples of senders include [Coil](https://coil.com/). For a USD $5 per month subscription, Coil members get access to all web monetized content everywhere on the internet.
+COMPOST will support multiple senders through Web Monetization. An example of a sender is [Coil](https://coil.com/). For a USD $5 per month subscription, Coil members get access to all web monetized content everywhere on the internet.
 
 **Receivers**
 
-A receiver is an entity that can receive Web Monetization payments on behalf of a website.
+A _receiver_ is an entity that can receive Web Monetization payments on behalf of a website.
 
 As of COMPOST’s first issue, COMPOST magazine has an account with [Uphold](https://uphold.com/), which receives web monetization payments on behalf of contributors and the magazine.
 
