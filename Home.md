@@ -1,4 +1,4 @@
-# Welcome to the🌱 COMPOST and Distributed Press Wiki🌱
+# Welcome to the🌱COMPOST and Distributed Press Wiki🌱
 
 This Wiki contains collaboratively maintained documentation that describes COMPOST magazine, including our tools, processes, culture, and ways of working.
 
