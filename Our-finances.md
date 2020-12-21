@@ -12,22 +12,30 @@ We aspire for transparency around finances where possible. This is reflected in 
 
 We use Open Collective to collect invoices and send payments. In order for us to do this, you will need to create a free [Open Collective account](https://opencollective.com/create).
 
-To submit an invoice, you will need to create a [new expense for COMPOST](https://opencollective.com/compost/expenses/new)
+To submit an invoice, you will need to create a [new expense for COMPOST](https://opencollective.com/compost/expenses/new).
 
-Then, select Invoice, and fill out the rest of the info so we can send you the payment by bank transfer in your local currency. The amount of the payout will be public, but all of your personal information will be private. 
+Then, select Invoice, and fill out the rest of the info so we can send you the payment by bank transfer in your local currency. All of your personal information, such as the invoice you send and bank information, will be private. Your account name and the amount of the payout will be public, and this helps us communicate our finances to the public.
 
-You may choose to use a pseudonym on Open Collective (to display publicly) but you will need to submit an invoice to us with your legal name or business entity (again, this info will remain private). 
+You may choose to use a pseudonym on Open Collective (to display publicly) but you will need to submit an invoice to us with your legal name or business entity (again, this info will remain private).
 
 We plan to make payments after your contribution has been received, but if you prefer other arrangements we can try to accommodate them.
 
-Please also send us a digital invoice (e.g., as a PDF) at hello@compost.digital and keep a copy for your records. This invoice should contain:
+Please attach a digital invoice (e.g., as a PDF) when submitting an invoice on Open Collective. Please keep a copy for your records. This invoice should contain:
 
 * What it is for (contribution name, work done, etc)
 * Amount to be paid
 * Your full name
 * Your physical address
-* The name of our collective (COMPOST)
-* The name of our Fiscal Host organization (Hypha Worker Co-operative Inc.)
+
+Addressed to:
+
+```
+COMPOST
+Hypha Worker Co-operative
+#1308-1403 Royal York Road
+Etobicoke, Ontario M9P 0A1
+Canada
+```
 
 We’ve provided a [template](https://docs.google.com/document/d/1KQvt1H-Q4UhaJzYafSDELkXJ3NJagyM-xbSxhAOr98Y/edit?usp=sharing) to help you prepare your invoice.
 
