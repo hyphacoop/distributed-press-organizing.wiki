@@ -23,7 +23,7 @@ We plan to make payments after your contribution has been received, but if you p
 Please attach a digital invoice (e.g., as a PDF) when submitting an invoice on Open Collective. Please keep a copy for your records. This invoice should contain:
 
 * What it is for (contribution name, work done, etc)
-* Amount to be paid
+* Amount to be paid in Canadian Dollars (CAD)
 * Your full name
 * Your physical address
 
