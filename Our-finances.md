@@ -6,7 +6,7 @@ We aspire for transparency around finances where possible. This is reflected in 
 
 * We receive and administer funds through [Open Collective](https://opencollective.com/compost)
 * We are experimenting with receiving funds through cryptocurrencies via [Gitcoin](https://gitcoin.co/grants/1385/compost)
-* We plan to build an interface to visualize funds received through [Web Monetization](https://webmonetization.org)
+* We plan to build an interface to visualize funds received through [Web Monetization](https://webmonetization.org) (about [micropayments using Coil](https://cinnamon.video/watch?v=450111686238536935))
 
 ## How to invoice COMPOST magazine
 
