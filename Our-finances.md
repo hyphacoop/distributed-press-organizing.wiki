@@ -10,6 +10,8 @@ We aspire for transparency around finances where possible. This is reflected in 
 
 ## How to invoice COMPOST magazine
 
+Contributors are expected to invoice COMPOST when their final piece has been received by the magazine editors.
+
 We use Open Collective to collect invoices and send payments. In order for us to do this, you will need to create a free [Open Collective account](https://opencollective.com/create).
 
 To submit an invoice, you will need to create a [new expense for COMPOST](https://opencollective.com/compost/expenses/new).
@@ -23,7 +25,7 @@ We plan to make payments after your contribution has been received, but if you p
 Please attach a digital invoice (e.g., as a PDF) when submitting an invoice on Open Collective. Please keep a copy for your records. This invoice should contain:
 
 * What it is for (contribution name, work done, etc)
-* Amount to be paid in Canadian Dollars (CAD)
+* Amount to be paid in **Canadian Dollars (CAD).** We will need to convert USD amounts to CAD since our host organization, Hypha Worker Co-operative is based in Toronto, Canada
 * Your full name
 * Your physical address
 
