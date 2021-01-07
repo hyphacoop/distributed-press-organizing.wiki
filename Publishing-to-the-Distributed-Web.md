@@ -19,6 +19,6 @@ You can try the HTTP gateways we operate at Distributed Press:
 - https://ipfs.distributed.press/ipns/staging.compost.digital/
 - https://hyper.distributed.press/staging.compost.digital/
 
-Even though we are using `https` here, the content still originate from the distributed networks, which means you can view the same content via the [ipfs.io gateway](https://ipfs.io/ipns/staging.compost.digital/), the [ipfs.deprecated.systems gateway](https://ipfs.deprecated.systems/ipns/staging.compost.digital/), and any other! This makes the content still highly available and resistant against mass censorship.
+Even though we are using `https` here, the content still originate from the distributed networks, which means you can view the same content via the [ipfs.io gateway](https://ipfs.io/ipns/staging.compost.digital/), the [ipfs.deprecated.systems gateway](https://ipfs.deprecated.systems/ipns/staging.compost.digital/), and any other! Since anyone can operate a gateway, the content is still highly available and resistant against mass censorship.
 
 These new protocols of digital distribution also make **content resistant to tampering**, and **archives with version history** can be easily replicated across networks and made highly available for global access. These same features for archival also allow creator works to be made highly available on the web while **avoiding dependence on proprietary content platforms** that hold these content to profit from their social networks.
