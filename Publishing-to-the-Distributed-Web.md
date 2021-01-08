@@ -2,7 +2,7 @@ The distributed web enables us to share content that **resist centralized forms 
 
 Distributed Press uses [IPFS](https://ipfs.io) and [Hypercore](https://hypercore-protocol.org) as our initial content sharing protocols. In addition to the familiar `https`, you can view our published content using the `ipfs` and `hypercore` schemes on compatible browsers.
 
-Here is an example of our website, `staging.compost.digital`, published using Distributed Press. It can be viewed on the Hypercore network at `hyper://staging.compost.digital` using [Beaker](https://beakerbrowser.com) and [Agregore](https://github.com/AgregoreWeb/agregore-browsers) browsers:
+Here is an example of our website, `staging.compost.digital`, published using Distributed Press. It can be viewed on the Hypercore network at `hyper://staging.compost.digital` using [Beaker](https://beakerbrowser.com) and [Agregore](https://github.com/AgregoreWeb/agregore-browser) browsers:
 
 <img src="https://github.com/hyphacoop/distributed-press-organizing/raw/master/images/desktop-agregore-hypercore.png" width="500">
 
