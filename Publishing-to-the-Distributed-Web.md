@@ -4,7 +4,7 @@ The Distributed Web, or the _Decentralized Web_, or _Web 3.0_, refer to new web 
 
 Content and social interactions on our current web is largely mediated by a handful of big technology companies wielding disproportionate power compared to the average user. This often leads to platform lock-in of audiences and favors content designed to capture attention. The centralized infrastructure also enables various forms of censorship, and economic or political reasons have often led to destruction of important creative and scientific works.
 
-As creators, we often have to decide whether to manage all the infrastructure independently, at the cost of our technical labor and access to audiences, or to rely on one of the dominant platforms operated a multinational company. By publishing to the Distributed Web using the Distributed Press, creators can retain ownership of their content, monetization channels, and access an _open_ network of audience, while minimizing technical overhead.
+As creators, we often have to decide whether to manage all the infrastructure independently, at the cost of our technical labor and access to audiences, or to rely on one of the dominant platforms operated by a multinational company. By publishing to the Distributed Web using the Distributed Press, creators can retain ownership of their content, monetization channels, and access an _open_ network of audience, while minimizing technical overhead.
 
 ## Making content available, everywhere and forever
 
