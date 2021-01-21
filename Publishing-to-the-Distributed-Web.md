@@ -14,7 +14,7 @@ Distributed Press uses [IPFS](https://ipfs.io) and [Hypercore](https://hypercore
 
 Here is an example of our website, `staging.compost.digital`, published using Distributed Press. It can be viewed on the Hypercore network at `hyper://staging.compost.digital` using [Beaker](https://beakerbrowser.com) and [Agregore](https://github.com/AgregoreWeb/agregore-browser) browsers:
 
-<img src="https://github.com/hyphacoop/distributed-press-organizing/raw/master/images/desktop-agregore-hypercore.png" width="600">
+<img src="https://github.com/hyphacoop/distributed-press-organizing/raw/master/images/desktop-agregore-hypercore.png" width="800">
 
 On the IPFS network, the same website can be accessed at `ipns://staging.compost.digital` using Firefox and Chrome with the [IPFS Companion](https://docs.ipfs.io/install/ipfs-companion/), or [Opera for Android](https://www.opera.com/mobile/opera-for-android). In this example, we are viewing a particular version of the website identified by the content ID (instead of the domain name) shown at the address bar:
 
@@ -24,7 +24,7 @@ For general information about browser support for the Distributed Web, please re
 
 Another option to browse content on the Distributed Web is to use a public HTTP gateway to view these content from the IPFS and Hypercore networks:
 
-<img src="https://github.com/hyphacoop/distributed-press-organizing/raw/master/images/desktop-firefox-http-ipns.png" width="600">
+<img src="https://github.com/hyphacoop/distributed-press-organizing/raw/master/images/desktop-firefox-http-ipns.png" width="800">
 
 You can try the HTTP gateways we operate at Distributed Press:
 
