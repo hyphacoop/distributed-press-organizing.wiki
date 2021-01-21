@@ -12,13 +12,12 @@ The Distributed Web enables us to share content that **resist centralized forms 
 
 Distributed Press uses [IPFS](https://ipfs.io) and [Hypercore](https://hypercore-protocol.org) as our initial content sharing protocols. In addition to the familiar `https`, you can view our published content using the `ipfs` and `hypercore` schemes on compatible browsers.
 
-Here is an example of our website, `staging.compost.digital`, published using Distributed Press. It can be viewed on the Hypercore network at `hyper://staging.compost.digital` using [Beaker](https://beakerbrowser.com) and [Agregore](https://github.com/AgregoreWeb/agregore-browser) browsers:
+Here is an example of our website, `staging.compost.digital`, published using Distributed Press. It can be viewed on the Hypercore network at `hyper://staging.compost.digital` using [Beaker](https://beakerbrowser.com) and [Agregore](https://github.com/AgregoreWeb/agregore-browser) browsers (left example below).
 
 <img src="https://github.com/hyphacoop/distributed-press-organizing/raw/master/images/desktop-agregore-hypercore.png" width="800">
-
-On the IPFS network, the same website can be accessed at `ipns://staging.compost.digital` using Firefox and Chrome with the [IPFS Companion](https://docs.ipfs.io/install/ipfs-companion/), or [Opera for Android](https://www.opera.com/mobile/opera-for-android). In this example, we are viewing a particular version of the website identified by the content ID (instead of the domain name) shown at the address bar:
-
 <img src="https://github.com/hyphacoop/distributed-press-organizing/raw/master/images/android-opera-ipfs.png" width="300">
+
+On the IPFS network, the same website can be accessed at `ipns://staging.compost.digital` using Firefox and Chrome with the [IPFS Companion](https://docs.ipfs.io/install/ipfs-companion/), or directly using [Brave](https://brave.com) and [Opera for Android](https://www.opera.com/mobile/opera-for-android). In this right example above, we are viewing a particular version of the website identified by the content ID (instead of the domain name) shown at the address bar.
 
 For general information about browser support for the Distributed Web, please refer to [are we distributed yet?](https://arewedistributedyet.com).
 
