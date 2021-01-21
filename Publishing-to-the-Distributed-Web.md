@@ -17,9 +17,7 @@ Here is an example of our website, `staging.compost.digital`, published using Di
 <img src="https://github.com/hyphacoop/distributed-press-organizing/raw/master/images/desktop-agregore-hypercore.png" width="600">
 <img src="https://github.com/hyphacoop/distributed-press-organizing/raw/master/images/android-opera-ipfs.png" width="250">
 
-On the IPFS network, the same website can be accessed at `ipns://staging.compost.digital` using Firefox and Chrome with the [IPFS Companion](https://docs.ipfs.io/install/ipfs-companion/), or directly using [Brave](https://brave.com) and [Opera for Android](https://www.opera.com/mobile/opera-for-android). In this right example above, we are viewing a particular version of the website identified by the content ID (instead of the domain name) shown at the address bar.
-
-For general information about browser support for the Distributed Web, please refer to [are we distributed yet?](https://arewedistributedyet.com).
+On the IPFS network, the same website can be accessed at `ipns://staging.compost.digital` using Firefox and Chrome with the [IPFS Companion](https://docs.ipfs.io/install/ipfs-companion/), or directly using [Brave](https://brave.com) and [Opera for Android](https://www.opera.com/mobile/opera-for-android). In this right example above, we are viewing a particular version of the website identified by the content ID (instead of the domain name) shown at the address bar. For general information about browser support for the Distributed Web, please refer to [are we distributed yet?](https://arewedistributedyet.com)
 
 Another option to browse content on the Distributed Web is to use a public HTTP gateway to view these content from the IPFS and Hypercore networks:
 
