@@ -14,7 +14,7 @@ Contributors are expected to invoice COMPOST when their final piece has been rec
 
 We use Open Collective to collect invoices and send payments. In order for us to do this, you will need to create a free [Open Collective account](https://opencollective.com/create).
 
-To submit an invoice, you will need to create a [new expense for COMPOST](https://opencollective.com/compost/expenses/new).
+To submit an invoice, you will need to create a [new expense for COMPOST](https://opencollective.com/compost/expenses/new). We strongly encourage choosing `BANK TRANSFER` as the payment method. We use a service called [TransferWise](https://transferwise.com) to make a bank deposit in your local currency, converted at the best exchange rates.
 
 Then, select Invoice, and fill out the rest of the info so we can send you the payment by bank transfer in your local currency. All of your personal information, such as the invoice you send and bank information, will be private. Your account name and the amount of the payout will be public, and this helps us communicate our finances to the public.
 
