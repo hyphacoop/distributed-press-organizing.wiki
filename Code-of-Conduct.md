@@ -33,7 +33,7 @@ If a participant engages in harassing behaviour, the organizers may take any act
 
 If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact a moderator or organizer immediately.
 
-Those who wish to report a violation but don’t feel comfortable talking to the organizers online or at an event can email [hello@compost.digital](mailto:hello@compost.digital), which currently monitored by Mai, Benedict, and Udit
+Those who wish to report a violation but don’t feel comfortable talking to the organizers online or at an event can email [hello@compost.digital](mailto:hello@compost.digital), which is currently monitored by Mai, Benedict, and Udit
 
 ## Acknowledgements
 This code of conduct has been adapted from [Toronto Mesh's CoC](https://tomesh.net/code-of-conduct/), which was in turn adapted from the anti-harassment policy from the [Geek Feminism Wiki](http://geekfeminism.wikia.com/wiki/Conference_anti-harassment/Policy) and draws inspiration from [No more rock stars: how to stop abuse in tech communities](https://hypatia.ca/2016/06/21/no-more-rock-stars/).
