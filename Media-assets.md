@@ -1,6 +1,6 @@
 # Media and promotion assets
 
-Use this page as a guide to help share and promote COMPOST magazine and Distributed Press. It includes both [visual](##visual) and [verbal](##verbal) assets below.
+Use this page as a guide to help share and promote COMPOST magazine and Distributed Press. It includes both [visual](#visual) and [verbal](#verbal) assets below.
 
 Quick links:
 * Download all [social media assets](https://github.com/hyphacoop/distributed-press-organizing/raw/master/social_media/social_media.zip)
