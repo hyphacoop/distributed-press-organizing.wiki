@@ -11,26 +11,27 @@ Tips while sharing:
 
 ## Verbal
 
-### COMPOST (1 line description)
-A magazine about the digital commons providing fertile ground for creative and collective experimentation.
+### COMPOST (1-line description)
+
+>A magazine about the digital commons providing fertile ground for creative and collective experimentation.
 
 ### COMPOST short description
 
-COMPOST is a magazine about the digital commons. We curate art, reflections, and experiments about building the web as a shared resource with active stewards.
+>COMPOST is a magazine about the digital commons. We curate art, reflections, and experiments about building the web as a shared resource with active stewards.
+>
+>We approach COMPOST as a process to metabolize and renew our relationships with the web, to imagine and build interdependent, equitable, and solidarity-based systems of communication and knowledge sharing.
 
-We approach COMPOST as a process to metabolize and renew our relationships with the web, to imagine and build interdependent, equitable, and solidarity-based systems of communication and knowledge sharing.
+### Distributed Press (1-line description)
 
-### Distributed Press (1 line description)
-
-Distributed Press is an open source publishing tool for the World Wide Web and DWeb.
+>Distributed Press is an open source publishing tool for the World Wide Web and DWeb.
 
 ### Distributed Press short description
 
-Distributed Press is an open source publishing tool for the World Wide Web and DWeb. It automates publishing and hosting content to the WWW that it seeds to Hypercore and IPFS. We are currently adding new features to deliver verifiable content to decentralized social networks like Aether and Scuttlebutt.
-
-In addition to seeding content, the Distributed Press API also seeds other project data over DWeb protocols. For example, the current Monetization API integrates with Ethereum and Open Collective to provide real-time project funding information. In the future, these APIs will support content verification and social messaging across DWeb ecosystems.
-
-The project is developed alongside its sister project — COMPOST magazine.
+>Distributed Press is an open source publishing tool for the World Wide Web and DWeb. It automates publishing and hosting content to the WWW that it seeds to Hypercore and IPFS. We are currently adding new features to deliver verifiable content to decentralized social networks like Aether and Scuttlebutt.
+>
+>In addition to seeding content, the Distributed Press API also seeds other project data over DWeb protocols. For example, the current Monetization API integrates with Ethereum and Open Collective to provide real-time project funding information. In the future, these APIs will support content verification and social messaging across DWeb ecosystems.
+>
+>The project is developed alongside its sister project — COMPOST magazine.
 
 ## Visual
 
