@@ -25,7 +25,7 @@ If your piece has a written component, please follow these guidelines:
 We have a standard layout for textual pieces, that is a single column text with breaks for visual media. For standard layouts, multimedia files should be: 
 
 - **WIDTH** - We set the width of the multimedia files to the max width of the column, i.e., ***740px***. ****If you submit an image that is smaller than 740px, it may appear pixelated. On a case by case basis, we can set a custom width for your images.
-- **HEIGHT** - No restrictions on height, but generally we have found that landscape multimedia formats look better than portrait
+- **HEIGHT** - No restrictions on height, but generally we have found that landscape dimensions looks better than portrait
 
 **Complex layout**
 
