@@ -1,10 +1,10 @@
 ## Articles & interviews
 
+- 02 NOV 2021 [COMPOST](https://radiostudent.si/druzba/tehno-klistir/compost), Radio Študent
 - 21 OCT 2021 [Mai Sutton: “If you want an interoperable Internet, start with how organizations work”](https://www.commonsnetwork.org/news/mai-sutton-if-you-want-an-interoperable-internet-start-with-how-organizations-work/), Commons Network
 - 27 MAY 2021 [Emergent Practices from the Decentralized Co-operative Web](https://blog.opencollective.com/emergent-practices-from-the-decentralized-co-operative-web/), Open Collective (MozFest)
 - 17 MAY 2021 [From the Bottom to the Top: Mai Ishikawa Sutton on the Decentralized Web](https://logicmag.io/distribution/from-the-bottom-to-the-top-mai-ishikawa-sutton-on-the-decentralized-web/), Logic Magazine
 - 07 MAR 2021 [An artist-centric magazine on the web and DWeb — COMPOST](https://community.webmonetization.org/udit/an-artist-centric-magazine-on-the-web-and-dweb-compost-3d6d), Web Monetization Community
-- 02 NOV 2021 [COMPOST](https://radiostudent.si/druzba/tehno-klistir/compost), Radio Študent
 
 ## Conference appearances
 
