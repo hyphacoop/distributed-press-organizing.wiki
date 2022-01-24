@@ -42,7 +42,7 @@ To apply to become a member, please send an email to hello@compost.digital title
 1. _**Why are you interested in participating in COMPOST’s governance?**_
 2. _**What do you hope to accomplish through your membership?**_
 
-**Deadline for application:** Midnight, Friday, Jan 21st, 2022 (anywhere on Earth)
+**Deadline for application:** Midnight, Tuesday, Jan 25th, 2022 (anywhere on Earth)
 
 ### What is the selection and onboarding process?
 
