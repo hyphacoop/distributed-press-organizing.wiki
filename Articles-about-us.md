@@ -1,5 +1,6 @@
 ## Articles & interviews
 
+- 04 OCT 2022 [The Battle for the Soul of the Web](https://www.theatlantic.com/technology/archive/2022/10/internet-archive-decentralized-web-web3-brewster-kahle/671647/), The Atlantic
 - 02 NOV 2021 [COMPOST](https://radiostudent.si/druzba/tehno-klistir/compost), Radio Študent
 - 21 OCT 2021 [Mai Sutton: “If you want an interoperable Internet, start with how organizations work”](https://www.commonsnetwork.org/news/mai-sutton-if-you-want-an-interoperable-internet-start-with-how-organizations-work/), Commons Network
 - 27 MAY 2021 [Emergent Practices from the Decentralized Co-operative Web](https://blog.opencollective.com/emergent-practices-from-the-decentralized-co-operative-web/), Open Collective (MozFest)
